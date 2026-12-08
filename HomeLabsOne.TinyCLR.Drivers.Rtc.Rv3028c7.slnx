@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/RV-3028-C7_App-Manual.pdf" />
+    <File Path="docs/RV-3028-C7_App-Manual.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="App/HomeLabsOne.TinyCLR.Drivers.Rtc.Rv3028c7.App.csproj" Id="a65ce240-c284-4d34-b83a-b1ca2bedf2b1">
+    <Deploy />
+  </Project>
+  <Project Path="HomeLabsOne.TinyCLR.Drivers.Rtc.Rv3028c7.csproj" Id="3861ae81-0d37-bbda-7a2a-3706fa48469f" />
+</Solution>
