@@ -11,8 +11,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{A65CE240-C284-4D34-B83A-B1CA2BEDF2B1}</ProjectGuid>
     <OutputType>Exe</OutputType>
-    <RootNamespace>HomeLabsOne.TinyCLR.Drivers.Memory</RootNamespace>
-    <AssemblyName>HomeLabsOne.TinyCLR.Drivers.Memory.At24c256.App</AssemblyName>
+    <RootNamespace>HomeLabsOne.TinyCLR.Drivers.Rtc</RootNamespace>
+    <AssemblyName>HomeLabsOne.TinyCLR.Drivers.Rtc.Rv3028c7.App</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <NoStdLib>true</NoStdLib>

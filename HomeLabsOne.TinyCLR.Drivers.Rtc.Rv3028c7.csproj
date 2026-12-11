@@ -11,8 +11,8 @@
     <ProjectGuid>{3861AE81-0D37-BBDA-7A2A-3706FA48469F}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>HomeLabsOne.TinyCLR.Drivers.Memory</RootNamespace>
-    <AssemblyName>HomeLabsOne.TinyCLR.Drivers.Memory.At24c256</AssemblyName>
+    <RootNamespace>HomeLabsOne.TinyCLR.Drivers.Rtc</RootNamespace>
+    <AssemblyName>HomeLabsOne.TinyCLR.Drivers.Rtc.Rv3028c7</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <NoStdLib>true</NoStdLib>
